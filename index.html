@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estofos Art'Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="video/fundo.mp4" type="video/mp4">
+    </video>
+
+    <section class="home">
+        <div class="conteudo">
+         <img src="imagens/logo.png" class="logo-empresa" alt="Logo Estofos Art'Designer">
+            <h1>Onde o Conforto Ganha Forma</h1>
+            <h2>A Nossa História</h2>
+            <p>
+                Desde 2017, a nossa missão tem sido transformar casas em lares e espaços em experiências.
+                O que hoje é uma referência no setor de estofos e decoração, nasceu de um sonho alimentado
+                pela dedicação e pelo desejo de elevar a arte de estofar a um novo patamar de excelência.
+            </p>
+            <h2>Da Tradição à Modernidade</h2>
+            <p>Acreditamos que cada peça de mobiliário conta uma história.</p>
+            <ul style="list-style: none; padding: 0;">
+                <li><b>Estilo Clássico:</b> Elegância intemporal</li>
+                <li><b>Estilo Moderno:</b> Minimalismo e inovação</li>
+            </ul>
+            <h2>Porquê Escolher-nos?</h2>
+            <p>O nosso diferencial reside no compromisso com o detalhe.</p>
+            <blockquote style="font-style: italic; border-left: 4px solid #fff; padding-left: 10px; margin: 20px 0;">
+                "Transformamos a visão dos nossos clientes em realidade."
+            </blockquote>
+            <p><b>Estofos Art'Designer – Desde 2017</b></p>
+        </div>
+    </section>
+
+    <section class="catalogo">
+        <div class="topo">
+            <h1>Catálogo</h1>
+            <input type="text" id="search" placeholder="Pesquisar (ex: sofá, azul, cama)...">
+            
+            <div class="filtros">
+                <button onclick="filtrar('todos')">Todos</button>
+                <button onclick="filtrar('sofa')">Sofás</button>
+                <button onclick="filtrar('cama')">Camas</button>
+                <button onclick="filtrar('mesa')">Mesas</button>
+                <button onclick="filtrar('cadeira')">Cadeiras</button>
+                <button onclick="filtrar('Cozinhas')">Cozinhas</button>
+            </div>
+        </div>
+
+        <div class="grid" id="grid-fotos"></div>
+    </section>
+
+    <div id="popup" class="popup">
+        <span class="close">&times;</span>
+        <img id="popupImg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
