@@ -1,19 +1,15 @@
 document.addEventListener("DOMContentLoaded", function () {
-
-    // ==========================================================
-    // ADICIONA AS TUAS FOTOS AQUI
-    // ==========================================================
     const baseDadosFotos = [
-         { src: "imagens/camas/cama5.jpg", cat: "cama", desc: "Cama de casal estofada3" },
-         { src: "imagens/camas/cama4.jpg", cat: "cama", desc: "Cama de casal estofada2" },
-         { src: "imagens/camas/cama3.jpg", cat: "cama", desc: "Cama de casal estofada1" },
-         { src: "imagens/camas/cama2.jpg", cat: "cama", desc: "Cama de casal estofada" },
-         { src: "imagens/camas/cama1.jpg", cat: "cama", desc: "Cama de casal estofada5" },
-         { src: "imagens/camas/cama6.jpg", cat: "cama", desc: "Cama de casal estofada5" },
-         { src: "imagens/camas/cama7.jpg", cat: "cama", desc: "Cama de casal estofada5" },
-         { src: "imagens/camas/cama8.jpg", cat: "cama", desc: "Cama de casal estofada5" },
-         { src: "imagens/camas/cama9.jpg", cat: "cama", desc: "Cama de casal estofada5" },
-         { src: "imagens/camas/cama10.jpg", cat: "cama", desc: "Cama de casal estofada5" },
+        { src: "imagens/camas/cama5.jpg", cat: "cama", desc: "Cama de casal estofada3" },
+        { src: "imagens/camas/cama4.jpg", cat: "cama", desc: "Cama de casal estofada2" },
+        { src: "imagens/camas/cama3.jpg", cat: "cama", desc: "Cama de casal estofada1" },
+        { src: "imagens/camas/cama2.jpg", cat: "cama", desc: "Cama de casal estofada" },
+        { src: "imagens/camas/cama1.jpg", cat: "cama", desc: "Cama de casal estofada5" },
+        { src: "imagens/camas/cama6.jpg", cat: "cama", desc: "Cama de casal estofada5" },
+        { src: "imagens/camas/cama7.jpg", cat: "cama", desc: "Cama de casal estofada5" },
+        { src: "imagens/camas/cama8.jpg", cat: "cama", desc: "Cama de casal estofada5" },
+        { src: "imagens/camas/cama9.jpg", cat: "cama", desc: "Cama de casal estofada5" },
+        { src: "imagens/camas/cama10.jpg", cat: "cama", desc: "Cama de casal estofada5" },
         { src: "imagens/sofas/sofa6.jpg", cat: "sofa", desc: "Sofá Novo" },
         { src: "imagens/sofas/sofa5.jpg", cat: "sofa", desc: "Sofá Novo" },
         { src: "imagens/sofas/sofa4.jpg", cat: "sofa", desc: "Sofá Novo" },
@@ -72,61 +68,109 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "imagens/roupeiros/roupeiro6.jpg", cat: "roupeiros", desc: "Roupeiros" },
         { src: "imagens/roupeiros/roupeiro7.jpg", cat: "roupeiros", desc: "Roupeiros" },
         { src: "imagens/roupeiros/roupeiro8.jpg", cat: "roupeiros", desc: "Roupeiros" },
-        
-
+        { src: "imagens/catalogo/Catalogo_page-1.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-2.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-3.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-4.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-5.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-6.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-7.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-8.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-9.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-10.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-11.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-12.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-13.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-14.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-15.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-16.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-17.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-18.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-19.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-20.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-21.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-22.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-23.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-24.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-25.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-26.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-27.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-28.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-29.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-30.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-31.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-32.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-33.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-34.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-35.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-36.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-37.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-38.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-39.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-40.jpg", cat: "catalogo", desc: "Catálogo" },
+        { src: "imagens/catalogo/Catalogo_page-41.jpg", cat: "catalogo", desc: "Catálogo" },
        
-        // Para adicionar mais, basta copiar a linha acima e mudar os dados
     ];
 
     const grid = document.getElementById("grid-fotos");
     const popup = document.getElementById("popup");
     const popupImg = document.getElementById("popupImg");
+    let fotosFiltradas = [...baseDadosFotos];
+    let indexAtual = 0;
 
-    // 1. GERAR A GRID AUTOMATICAMENTE
-    function gerarGrid() {
+    function gerarGrid(lista = baseDadosFotos) {
         grid.innerHTML = "";
-        baseDadosFotos.forEach(foto => {
+        lista.forEach((foto, index) => {
             const img = document.createElement("img");
             img.src = foto.src;
             img.alt = foto.desc;
             img.className = `item ${foto.cat}`;
-            
-            // Evento de Zoom
-            img.onclick = () => {
-                popupImg.src = img.src;
-                popup.classList.add("show");
-            };
-            
+            img.onclick = () => abrirPopup(index, lista);
             grid.appendChild(img);
         });
     }
 
-    gerarGrid();
+    function abrirPopup(index, lista) {
+        fotosFiltradas = lista;
+        indexAtual = index;
+        popupImg.src = fotosFiltradas[indexAtual].src;
+        popup.classList.add("show");
+    }
 
-    // 2. FILTROS
+    function mudarFoto(direcao) {
+        indexAtual += direcao;
+        if (indexAtual < 0) indexAtual = fotosFiltradas.length - 1;
+        if (indexAtual >= fotosFiltradas.length) indexAtual = 0;
+        popupImg.src = fotosFiltradas[indexAtual].src;
+    }
+
     window.filtrar = function(categoria) {
-        const itens = document.querySelectorAll(".item");
-        itens.forEach(item => {
-            if (categoria === "todos" || item.classList.contains(categoria)) {
-                item.style.display = "block";
-            } else {
-                item.style.display = "none";
-            }
-        });
+        const filtradas = categoria === "todos" 
+            ? baseDadosFotos 
+            : baseDadosFotos.filter(f => f.cat === categoria);
+        gerarGrid(filtradas);
     };
 
-    // 3. PESQUISA
     document.getElementById("search").addEventListener("input", function() {
         const termo = this.value.toLowerCase();
-        const itens = document.querySelectorAll(".item");
-        
-        itens.forEach(item => {
-            const descricao = item.alt.toLowerCase();
-            item.style.display = descricao.includes(termo) ? "block" : "none";
-        });
+        const filtradas = baseDadosFotos.filter(f => f.desc.toLowerCase().includes(termo));
+        gerarGrid(filtradas);
     });
 
-    // 4. FECHAR POPUP
+    // Eventos de Navegação
+    document.getElementById("prevBtn").onclick = (e) => { e.stopPropagation(); mudarFoto(-1); };
+    document.getElementById("nextBtn").onclick = (e) => { e.stopPropagation(); mudarFoto(1); };
+    
+    // Atalhos de Teclado
+    document.addEventListener("keydown", (e) => {
+        if (!popup.classList.contains("show")) return;
+        if (e.key === "ArrowLeft") mudarFoto(-1);
+        if (e.key === "ArrowRight") mudarFoto(1);
+        if (e.key === "Escape") popup.classList.remove("show");
+    });
+
     document.querySelector(".close").onclick = () => popup.classList.remove("show");
     popup.onclick = (e) => { if(e.target === popup) popup.classList.remove("show"); };
+
+    gerarGrid();
 });
